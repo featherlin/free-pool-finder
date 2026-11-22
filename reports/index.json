@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-22",
+    "generated_at": "2026-11-22T20:15:54.448628+08:00",
+    "markdown": "reports/2026-11-22.md",
+    "json": "reports/2026-11-22.json"
+  },
+  {
     "date": "2026-11-15",
     "generated_at": "2026-11-15T19:45:02.266943+08:00",
     "markdown": "reports/2026-11-15.md",

@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-15",
-  "generated_at": "2026-11-15T19:45:02.266943+08:00",
+  "date": "2026-11-22",
+  "generated_at": "2026-11-22T20:15:54.448628+08:00",
   "notice": "存活需在路由器面板用中国出口手动验证。本工具只做 GitHub 发现和格式预筛，不做云端 alive/health-check。",
   "node_count_note": "节点数为链接计数(粗略,去重前)，仅供排序，实际可用数以路由器面板'存活/总'为准。",
   "summary": {
     "scanned_repos": 80,
-    "passed_repos": 40,
-    "pending_candidates": 90,
-    "weekly_new_candidates": 5,
-    "new_candidates": 5,
+    "passed_repos": 42,
+    "pending_candidates": 96,
+    "weekly_new_candidates": 6,
+    "new_candidates": 6,
     "in_use_sources": 7,
     "rejected_sources": 4
   },
@@ -125,21 +125,6 @@
       ]
     },
     {
-      "full_name": "Barabama/FreeNodes",
-      "html_url": "https://github.com/Barabama/FreeNodes",
-      "url": "https://testingcf.jsdelivr.net/gh/Barabama/FreeNodes@main/nodes/nodev2ray.txt",
-      "format": "plain",
-      "nodes": 4025,
-      "stars": 3427,
-      "repo_pushed_at": "2026-11-15",
-      "description": "v2ray、clash免费节点爬虫，自动更新",
-      "first_seen": "2026-06-13",
-      "last_seen": "2026-11-15",
-      "risk_hints": [
-        "⚠超大池(探测负载高,留意)"
-      ]
-    },
-    {
       "full_name": "clashfreenodecom/clashfreenode.com",
       "html_url": "https://github.com/clashfreenodecom/clashfreenode.com",
       "url": "https://testingcf.jsdelivr.net/gh/clashfreenodecom/clashfreenode.com@main/feed/v2ray-20260818.txt",
@@ -156,16 +141,31 @@
       ]
     },
     {
+      "full_name": "Barabama/FreeNodes",
+      "html_url": "https://github.com/Barabama/FreeNodes",
+      "url": "https://testingcf.jsdelivr.net/gh/Barabama/FreeNodes@main/nodes/nodev2ray.txt",
+      "format": "plain",
+      "nodes": 3269,
+      "stars": 3447,
+      "repo_pushed_at": "2026-11-22",
+      "description": "v2ray、clash免费节点爬虫，自动更新",
+      "first_seen": "2026-06-13",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠超大池(探测负载高,留意)"
+      ]
+    },
+    {
       "full_name": "Alirewa/V2ray-Configs",
       "html_url": "https://github.com/Alirewa/V2ray-Configs",
       "url": "https://testingcf.jsdelivr.net/gh/Alirewa/V2ray-Configs@main/config.txt",
       "format": "plain",
       "nodes": 2000,
       "stars": 43,
-      "repo_pushed_at": "2026-11-15",
+      "repo_pushed_at": "2026-11-22",
       "description": "Free V2Ray / Xray subscription link — 1000+ configs auto-collected every 15 min from 180+ Telegram channels and GitHub sources. No login, no ads.",
       "first_seen": "2026-06-13",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-22",
       "risk_hints": []
     },
     {
@@ -186,12 +186,12 @@
       "html_url": "https://github.com/jiuzihe36/free-vpn-sub",
       "url": "https://testingcf.jsdelivr.net/gh/jiuzihe36/free-vpn-sub@main/sub/by-protocol/vmess.txt",
       "format": "plain",
-      "nodes": 1872,
+      "nodes": 1873,
       "stars": 0,
-      "repo_pushed_at": "2026-11-15",
+      "repo_pushed_at": "2026-11-22",
       "description": "Free VPN subscription aggregator with tags",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠低星(信任低,可能SEO垃圾仓库)"
       ]
@@ -225,19 +225,6 @@
       ]
     },
     {
-      "full_name": "cbusifabcap/daily_free_vpn",
-      "html_url": "https://github.com/cbusifabcap/daily_free_vpn",
-      "url": "https://testingcf.jsdelivr.net/gh/cbusifabcap/daily_free_vpn@main/sub/sub.yml",
-      "format": "base64",
-      "nodes": 1717,
-      "stars": 416,
-      "repo_pushed_at": "2026-11-15",
-      "description": "分享免费节点、免费机场、付费机场、电报代理、ssr节点、v2ray节点、v2ray订阅、clash节点、clash订阅、shadowrocket订阅、Quantumult X订阅、Clash .NET订阅、小火箭节点、小猫咪节点、免费翻墙、免费科学上网、免费梯子、免费trojan节点、蓝灯、谷歌商店、翻墙梯子、安卓VPN、iphone翻墙节点、iphone vpn、一键翻墙浏览器、节点分享、免费SSR、蓝灯、谷歌商店、V2ary免费节点、代理、proxy代理科学上网、TG代理、电报代理、Telegram代理、ip加速、翻墙软件、socks5、破解VPN、机场推荐、节点订阅、破解VPN  ",
-      "first_seen": "2026-07-05",
-      "last_seen": "2026-11-15",
-      "risk_hints": []
-    },
-    {
       "full_name": "worldmarketing02-design/proxy-master-list",
       "html_url": "https://github.com/worldmarketing02-design/proxy-master-list",
       "url": "https://testingcf.jsdelivr.net/gh/worldmarketing02-design/proxy-master-list@main/sub.txt",
@@ -268,16 +255,16 @@
       ]
     },
     {
-      "full_name": "svinakraft-maker/FlareFeed",
-      "html_url": "https://github.com/svinakraft-maker/FlareFeed",
-      "url": "https://testingcf.jsdelivr.net/gh/svinakraft-maker/FlareFeed@main/public/vless.txt",
-      "format": "plain",
-      "nodes": 1151,
-      "stars": 33,
-      "repo_pushed_at": "2026-11-15",
-      "description": "🛜🛜🛜 Free VPN 🛜🛜🛜, Russia Bybass (VLESS/VMess/Trojan/SS/Hy2/TUIC) Through Cloudflare Workers.",
-      "first_seen": "2026-10-04",
-      "last_seen": "2026-11-15",
+      "full_name": "VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
+      "html_url": "https://github.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
+      "url": "https://testingcf.jsdelivr.net/gh/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy@main/combine/v2ray.config.txt",
+      "format": "base64",
+      "nodes": 1325,
+      "stars": 5768,
+      "repo_pushed_at": "2026-11-22",
+      "description": "Top free VPN (ClashX & V2Ray proxy) with subscription links. [免费VPN、免费梯子、免费科学上网、免费订阅链接、免费节点、精选、ClashX & V2Ray 教程]",
+      "first_seen": "2026-10-11",
+      "last_seen": "2026-11-22",
       "risk_hints": []
     },
     {
@@ -285,12 +272,12 @@
       "html_url": "https://github.com/MahanKenway/Freedom-V2Ray",
       "url": "https://testingcf.jsdelivr.net/gh/MahanKenway/Freedom-V2Ray@main/configs/vmess.txt",
       "format": "plain",
-      "nodes": 1031,
-      "stars": 123,
-      "repo_pushed_at": "2026-11-08",
+      "nodes": 1070,
+      "stars": 126,
+      "repo_pushed_at": "2026-11-22",
       "description": "V2Ray Collector | Auto-Update every 2 hours |VLESS, VMESS, Trojan & Reality configs. 🕊️ For a Free Iran - برای آزادی ایران",
       "first_seen": "2026-06-13",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "🇮🇷伊朗源(地理错配,中国出口大概率连不上)"
       ]
@@ -302,39 +289,11 @@
       "format": "base64",
       "nodes": 979,
       "stars": 34,
-      "repo_pushed_at": "2026-11-15",
+      "repo_pushed_at": "2026-11-22",
       "description": "nodefree",
       "first_seen": "2026-06-13",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-22",
       "risk_hints": []
-    },
-    {
-      "full_name": "VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
-      "html_url": "https://github.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
-      "url": "https://testingcf.jsdelivr.net/gh/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy@main/combine/v2ray.config.txt",
-      "format": "base64",
-      "nodes": 952,
-      "stars": 5746,
-      "repo_pushed_at": "2026-11-15",
-      "description": "Top free VPN (ClashX & V2Ray proxy) with subscription links. [免费VPN、免费梯子、免费科学上网、免费订阅链接、免费节点、精选、ClashX & V2Ray 教程]",
-      "first_seen": "2026-10-11",
-      "last_seen": "2026-11-15",
-      "risk_hints": []
-    },
-    {
-      "full_name": "chenzhihan1751-cyber/node-sub-zixf",
-      "html_url": "https://github.com/chenzhihan1751-cyber/node-sub-zixf",
-      "url": "https://testingcf.jsdelivr.net/gh/chenzhihan1751-cyber/node-sub-zixf@main/sub/base64.txt",
-      "format": "base64",
-      "nodes": 884,
-      "stars": 8,
-      "repo_pushed_at": "2026-11-15",
-      "description": "自动更新的免费节点订阅：每 6 小时聚合 9 个公开源，清洗广告节点 + 去重 + TCP 存活检测，输出 V2rayN / Clash / Mihomo 可用的 base64 订阅 | free v2ray clash nodes subscription, auto-updated every 6 hours",
-      "first_seen": "2026-10-11",
-      "last_seen": "2026-11-15",
-      "risk_hints": [
-        "⚠低星(信任低,可能SEO垃圾仓库)"
-      ]
     },
     {
       "full_name": "niq0n0pin/v2rayfree-nice-tracker",
@@ -367,46 +326,29 @@
       ]
     },
     {
+      "full_name": "chenzhihan1751-cyber/node-sub-zixf",
+      "html_url": "https://github.com/chenzhihan1751-cyber/node-sub-zixf",
+      "url": "https://testingcf.jsdelivr.net/gh/chenzhihan1751-cyber/node-sub-zixf@main/sub/base64.txt",
+      "format": "base64",
+      "nodes": 743,
+      "stars": 10,
+      "repo_pushed_at": "2026-11-22",
+      "description": "自动更新的免费节点订阅：每 6 小时聚合 9 个公开源，清洗广告节点 + 去重 + TCP 存活检测，输出 V2rayN / Clash / Mihomo 可用的 base64 订阅 | free v2ray clash nodes subscription, auto-updated every 6 hours",
+      "first_seen": "2026-10-11",
+      "last_seen": "2026-11-22",
+      "risk_hints": []
+    },
+    {
       "full_name": "noahclanman/free-xray-gcp",
       "html_url": "https://github.com/noahclanman/free-xray-gcp",
       "url": "https://testingcf.jsdelivr.net/gh/noahclanman/free-xray-gcp@main/output/all/configs_base64.txt",
       "format": "base64",
-      "nodes": 773,
+      "nodes": 702,
       "stars": 2,
-      "repo_pushed_at": "2026-11-15",
+      "repo_pushed_at": "2026-11-22",
       "description": "Real-delay tested free Xray configs — VLESS, VMess, Trojan, Shadowsocks. Every config proxies a real HTTP request before it is published. GCP-first, Asia-first, rebuilt every 30 minutes by GitHub Actions.",
       "first_seen": "2026-10-25",
-      "last_seen": "2026-11-15",
-      "risk_hints": [
-        "⚠低星(信任低,可能SEO垃圾仓库)"
-      ]
-    },
-    {
-      "full_name": "lorenzazy7kenyon/free-vpn-subscriptions",
-      "html_url": "https://github.com/lorenzazy7kenyon/free-vpn-subscriptions",
-      "url": "https://testingcf.jsdelivr.net/gh/lorenzazy7kenyon/free-vpn-subscriptions@main/output/v2ray-base64.txt",
-      "format": "base64",
-      "nodes": 715,
-      "stars": 0,
-      "repo_pushed_at": "2026-11-15",
-      "description": "?????????? VPN-???????? - ?????????? ?????? ???, ??????? ?????????. Clash / sing-box / v2ray",
-      "first_seen": "2026-10-18",
-      "last_seen": "2026-11-15",
-      "risk_hints": [
-        "⚠低星(信任低,可能SEO垃圾仓库)"
-      ]
-    },
-    {
-      "full_name": "guhaoxin123/dsh-vpn",
-      "html_url": "https://github.com/guhaoxin123/dsh-vpn",
-      "url": "https://testingcf.jsdelivr.net/gh/guhaoxin123/dsh-vpn@main/v2rayng.txt",
-      "format": "base64",
-      "nodes": 697,
-      "stars": 0,
-      "repo_pushed_at": "2026-11-15",
-      "description": "auto-updated clash subscription (merged free sources)",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠低星(信任低,可能SEO垃圾仓库)"
       ]
@@ -440,16 +382,29 @@
       "risk_hints": []
     },
     {
-      "full_name": "zueston/proxy-hub",
-      "html_url": "https://github.com/zueston/proxy-hub",
-      "url": "https://testingcf.jsdelivr.net/gh/zueston/proxy-hub@main/out/base64.txt",
+      "full_name": "cbusifabcap/daily_free_vpn",
+      "html_url": "https://github.com/cbusifabcap/daily_free_vpn",
+      "url": "https://testingcf.jsdelivr.net/gh/cbusifabcap/daily_free_vpn@main/sub/sub.yml",
       "format": "base64",
-      "nodes": 576,
-      "stars": 2,
-      "repo_pushed_at": "2026-11-15",
-      "description": "Auto-tested free Clash / V2Ray subscription pool (hourly refresh)",
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-11-15",
+      "nodes": 609,
+      "stars": 442,
+      "repo_pushed_at": "2026-11-22",
+      "description": "分享免费节点、免费机场、付费机场、电报代理、ssr节点、v2ray节点、v2ray订阅、clash节点、clash订阅、shadowrocket订阅、Quantumult X订阅、Clash .NET订阅、小火箭节点、小猫咪节点、免费翻墙、免费科学上网、免费梯子、免费trojan节点、蓝灯、谷歌商店、翻墙梯子、安卓VPN、iphone翻墙节点、iphone vpn、一键翻墙浏览器、节点分享、免费SSR、蓝灯、谷歌商店、V2ary免费节点、代理、proxy代理科学上网、TG代理、电报代理、Telegram代理、ip加速、翻墙软件、socks5、破解VPN、机场推荐、节点订阅、破解VPN  ",
+      "first_seen": "2026-07-05",
+      "last_seen": "2026-11-22",
+      "risk_hints": []
+    },
+    {
+      "full_name": "lorenzazy7kenyon/free-vpn-subscriptions",
+      "html_url": "https://github.com/lorenzazy7kenyon/free-vpn-subscriptions",
+      "url": "https://testingcf.jsdelivr.net/gh/lorenzazy7kenyon/free-vpn-subscriptions@main/output/v2ray-base64.txt",
+      "format": "base64",
+      "nodes": 583,
+      "stars": 0,
+      "repo_pushed_at": "2026-11-22",
+      "description": "?????????? VPN-???????? - ?????????? ?????? ???, ??????? ?????????. Clash / sing-box / v2ray",
+      "first_seen": "2026-10-18",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠低星(信任低,可能SEO垃圾仓库)"
       ]
@@ -459,12 +414,55 @@
       "html_url": "https://github.com/alireza786786/Free-V2ray-Configs",
       "url": "https://testingcf.jsdelivr.net/gh/alireza786786/Free-V2ray-Configs@main/servers/vless_servers.txt",
       "format": "plain",
-      "nodes": 501,
-      "stars": 2,
-      "repo_pushed_at": "2026-11-15",
+      "nodes": 564,
+      "stars": 3,
+      "repo_pushed_at": "2026-11-22",
       "description": "V2Ray, VLESS, VMess, Trojan, Hysteria2, SSR, SOCKS5, Telegram MTProto Proxy, Clash, V2RayNG, NekoBox 🚀 30-Min Auto Updates | Explore the Repo Now! ✈️ @Goodbaye_filtering 🔥 آپدیت خودکار هر ۳۰ دقیقه | مخزن را همین الان ببینید! ✈️ @Goodbaye_filtering",
       "first_seen": "2026-10-25",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
+    },
+    {
+      "full_name": "svinakraft-maker/FlareFeed",
+      "html_url": "https://github.com/svinakraft-maker/FlareFeed",
+      "url": "https://testingcf.jsdelivr.net/gh/svinakraft-maker/FlareFeed@main/public/vless.txt",
+      "format": "plain",
+      "nodes": 562,
+      "stars": 33,
+      "repo_pushed_at": "2026-11-22",
+      "description": "🛜🛜🛜 Free VPN 🛜🛜🛜, Russia Bybass (VLESS/VMess/Trojan/SS/Hy2/TUIC) Through Cloudflare Workers.",
+      "first_seen": "2026-10-04",
+      "last_seen": "2026-11-22",
+      "risk_hints": []
+    },
+    {
+      "full_name": "zueston/proxy-hub",
+      "html_url": "https://github.com/zueston/proxy-hub",
+      "url": "https://testingcf.jsdelivr.net/gh/zueston/proxy-hub@main/out/base64.txt",
+      "format": "base64",
+      "nodes": 554,
+      "stars": 2,
+      "repo_pushed_at": "2026-11-22",
+      "description": "Auto-tested free Clash / V2Ray subscription pool (hourly refresh)",
+      "first_seen": "2026-11-01",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
+    },
+    {
+      "full_name": "lucas8864/freesub",
+      "html_url": "https://github.com/lucas8864/freesub",
+      "url": "https://testingcf.jsdelivr.net/gh/lucas8864/freesub@main/output/v2ray.txt",
+      "format": "base64",
+      "nodes": 461,
+      "stars": 4,
+      "repo_pushed_at": "2026-11-22",
+      "description": "免费节点自动测活订阅池 (含真实家宽/住宅IP甄选)",
+      "first_seen": "2026-09-20",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠低星(信任低,可能SEO垃圾仓库)"
       ]
@@ -485,31 +483,29 @@
       ]
     },
     {
-      "full_name": "lucas8864/freesub",
-      "html_url": "https://github.com/lucas8864/freesub",
-      "url": "https://testingcf.jsdelivr.net/gh/lucas8864/freesub@main/output/v2ray.txt",
-      "format": "base64",
-      "nodes": 434,
-      "stars": 4,
-      "repo_pushed_at": "2026-11-15",
-      "description": "免费节点自动测活订阅池 (含真实家宽/住宅IP甄选)",
-      "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
-      "risk_hints": [
-        "⚠低星(信任低,可能SEO垃圾仓库)"
-      ]
+      "full_name": "ermaozi/get_subscribe",
+      "html_url": "https://github.com/ermaozi/get_subscribe",
+      "url": "https://testingcf.jsdelivr.net/gh/ermaozi/get_subscribe@main/subscribe/v2ray.txt",
+      "format": "plain",
+      "nodes": 392,
+      "stars": 9516,
+      "repo_pushed_at": "2026-11-22",
+      "description": "✈️ 白嫖免费机场  / 免费VPN -> 自动获取免 clash/v2ray/trojan/sr/ssr 订阅链接，持续更新 | 科学上网 | 翻墙",
+      "first_seen": "2026-08-23",
+      "last_seen": "2026-11-22",
+      "risk_hints": []
     },
     {
       "full_name": "meroseem/acaesub",
       "html_url": "https://github.com/meroseem/acaesub",
       "url": "https://testingcf.jsdelivr.net/gh/meroseem/acaesub@main/output/v2ray.txt",
       "format": "base64",
-      "nodes": 410,
+      "nodes": 343,
       "stars": 7,
-      "repo_pushed_at": "2026-11-15",
+      "repo_pushed_at": "2026-11-22",
       "description": "免费节点自动测活家庭宽带IP订阅池。",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠低星(信任低,可能SEO垃圾仓库)"
       ]
@@ -530,19 +526,6 @@
       ]
     },
     {
-      "full_name": "ProblemTheCode/SylphNet-public",
-      "html_url": "https://github.com/ProblemTheCode/SylphNet-public",
-      "url": "https://testingcf.jsdelivr.net/gh/ProblemTheCode/SylphNet-public@main/sub/sub.txt",
-      "format": "base64",
-      "nodes": 317,
-      "stars": 15,
-      "repo_pushed_at": "2026-11-15",
-      "description": "⚡ SylphNet — Free V2Ray/VLESS/VMess/Trojan subscription, 350+ configs, auto-updated every 15 minutes | @SylphNet",
-      "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
-      "risk_hints": []
-    },
-    {
       "full_name": "wrny7/free-node-sub",
       "html_url": "https://github.com/wrny7/free-node-sub",
       "url": "https://testingcf.jsdelivr.net/gh/wrny7/free-node-sub@main/docs/sub-big.txt",
@@ -556,6 +539,19 @@
       "risk_hints": [
         "⚠低星(信任低,可能SEO垃圾仓库)"
       ]
+    },
+    {
+      "full_name": "ProblemTheCode/SylphNet-public",
+      "html_url": "https://github.com/ProblemTheCode/SylphNet-public",
+      "url": "https://testingcf.jsdelivr.net/gh/ProblemTheCode/SylphNet-public@main/sub/sub.txt",
+      "format": "base64",
+      "nodes": 291,
+      "stars": 15,
+      "repo_pushed_at": "2026-11-22",
+      "description": "⚡ SylphNet — Free V2Ray/VLESS/VMess/Trojan subscription, 350+ configs, auto-updated every 15 minutes | @SylphNet",
+      "first_seen": "2026-09-20",
+      "last_seen": "2026-11-22",
+      "risk_hints": []
     },
     {
       "full_name": "F0rc3Run/F0rc3Run",
@@ -586,6 +582,21 @@
       ]
     },
     {
+      "full_name": "V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub",
+      "html_url": "https://github.com/V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub",
+      "url": "https://testingcf.jsdelivr.net/gh/V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub@main/sub.txt",
+      "format": "plain",
+      "nodes": 200,
+      "stars": 1,
+      "repo_pushed_at": "2026-11-22",
+      "description": "Free V2Ray, VLESS, VMess, Trojan & Shadowsocks Configs | Auto-Updated Hourly Subscription Link by @V2HUBIR | کانفیگ رایگان و لینک ساب وی تو ری",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
+    },
+    {
       "full_name": "miladtahanian/V2RayCFGTesterPro",
       "html_url": "https://github.com/miladtahanian/V2RayCFGTesterPro",
       "url": "https://testingcf.jsdelivr.net/gh/miladtahanian/V2RayCFGTesterPro@main/subscriptions/subscription.txt",
@@ -597,21 +608,6 @@
       "first_seen": "2026-06-13",
       "last_seen": "2026-06-13",
       "risk_hints": []
-    },
-    {
-      "full_name": "V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub",
-      "html_url": "https://github.com/V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub",
-      "url": "https://testingcf.jsdelivr.net/gh/V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub@main/sub.txt",
-      "format": "plain",
-      "nodes": 200,
-      "stars": 1,
-      "repo_pushed_at": "2026-11-15",
-      "description": "Free V2Ray, VLESS, VMess, Trojan & Shadowsocks Configs | Auto-Updated Hourly Subscription Link by @V2HUBIR | کانفیگ رایگان و لینک ساب وی تو ری",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
-      "risk_hints": [
-        "⚠低星(信任低,可能SEO垃圾仓库)"
-      ]
     },
     {
       "full_name": "fenglinhuowu/FreeNodes",
@@ -655,17 +651,34 @@
       "risk_hints": []
     },
     {
-      "full_name": "OgdenThomas/freesub",
-      "html_url": "https://github.com/OgdenThomas/freesub",
-      "url": "https://testingcf.jsdelivr.net/gh/OgdenThomas/freesub@main/output/v2ray.txt",
+      "full_name": "haiwanai/free-nodes",
+      "html_url": "https://github.com/haiwanai/free-nodes",
+      "url": "https://testingcf.jsdelivr.net/gh/haiwanai/free-nodes@main/sub.txt",
       "format": "base64",
-      "nodes": 153,
-      "stars": 27,
-      "repo_pushed_at": "2026-11-15",
-      "description": "🚀 免费节点自动测活订阅池 (含真实家宽/住宅IP甄选) | 支持 Clash / v2rayN / sing-box 全协议",
-      "first_seen": "2026-09-20",
-      "last_seen": "2026-11-15",
-      "risk_hints": []
+      "nodes": 160,
+      "stars": 0,
+      "repo_pushed_at": "2026-11-22",
+      "description": "每日免费节点订阅｜每天实测后只发能连通的节点，Clash / 小火箭 / v2rayN 可直接导入",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
+    },
+    {
+      "full_name": "shifeiquan520/shifeiquan3",
+      "html_url": "https://github.com/shifeiquan520/shifeiquan3",
+      "url": "https://testingcf.jsdelivr.net/gh/shifeiquan520/shifeiquan3@main/output/base64.txt",
+      "format": "base64",
+      "nodes": 150,
+      "stars": 0,
+      "repo_pushed_at": "2026-11-22",
+      "description": "free clash/v2ray nodes subscription, auto tested every 3 hours",
+      "first_seen": "2026-10-25",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
     },
     {
       "full_name": "xibanyahu/phppachong-freenode",
@@ -681,6 +694,19 @@
       "risk_hints": []
     },
     {
+      "full_name": "OgdenThomas/freesub",
+      "html_url": "https://github.com/OgdenThomas/freesub",
+      "url": "https://testingcf.jsdelivr.net/gh/OgdenThomas/freesub@main/output/v2ray.txt",
+      "format": "base64",
+      "nodes": 119,
+      "stars": 28,
+      "repo_pushed_at": "2026-11-22",
+      "description": "🚀 免费节点自动测活订阅池 (含真实家宽/住宅IP甄选) | 支持 Clash / v2rayN / sing-box 全协议",
+      "first_seen": "2026-09-20",
+      "last_seen": "2026-11-22",
+      "risk_hints": []
+    },
+    {
       "full_name": "skxxxkx666/freeport-manifest",
       "html_url": "https://github.com/skxxxkx666/freeport-manifest",
       "url": "https://testingcf.jsdelivr.net/gh/skxxxkx666/freeport-manifest@main/public/free/20260803/v2ray.txt",
@@ -691,6 +717,21 @@
       "description": "Daily Clash and V2Ray subscription manifest built with Astro 7",
       "first_seen": "2026-08-02",
       "last_seen": "2026-09-06",
+      "risk_hints": [
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
+    },
+    {
+      "full_name": "Leechuihui/FreeHarbor",
+      "html_url": "https://github.com/Leechuihui/FreeHarbor",
+      "url": "https://testingcf.jsdelivr.net/gh/Leechuihui/FreeHarbor@main/sub/vless.txt",
+      "format": "plain",
+      "nodes": 116,
+      "stars": 1,
+      "repo_pushed_at": "2026-11-22",
+      "description": "FreeHarbor — Free VPN node subscriptions, auto-updated every 3h, verified with real egress checks. Bilingual guides. 永久免费节点订阅",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠低星(信任低,可能SEO垃圾仓库)"
       ]
@@ -745,38 +786,38 @@
       "format": "base64",
       "nodes": 71,
       "stars": 8,
-      "repo_pushed_at": "2026-11-15",
+      "repo_pushed_at": "2026-11-22",
       "description": "免费节点、免费订阅 FreeSubs FreeNodes 利用 subs-check 自动从节点池爬取分享，支持 v2ray clash 等各种代理软件，部分需自行转换。",
       "first_seen": "2026-09-06",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠低星(信任低,可能SEO垃圾仓库)"
       ]
-    },
-    {
-      "full_name": "TelegaVPN/free-vpn-keys",
-      "html_url": "https://github.com/TelegaVPN/free-vpn-keys",
-      "url": "https://testingcf.jsdelivr.net/gh/TelegaVPN/free-vpn-keys@main/sub/base64/vless.txt",
-      "format": "base64",
-      "nodes": 62,
-      "stars": 10,
-      "repo_pushed_at": "2026-11-15",
-      "description": "Open Xray-core & sing-box telemetry dataset, split-tunneling rulesets, CLI security auditor, and auto-verified VLESS Reality / Hysteria2 / Clash Meta feeds.",
-      "first_seen": "2026-10-18",
-      "last_seen": "2026-11-15",
-      "risk_hints": []
     },
     {
       "full_name": "snakem982/proxypool",
       "html_url": "https://github.com/snakem982/proxypool",
       "url": "https://testingcf.jsdelivr.net/gh/snakem982/proxypool@main/source/v2ray-2.txt",
       "format": "base64",
-      "nodes": 60,
-      "stars": 2277,
-      "repo_pushed_at": "2026-11-15",
+      "nodes": 59,
+      "stars": 2294,
+      "repo_pushed_at": "2026-11-22",
       "description": "Free Proxies，Free Nodes，免费节点，白嫖节点，免费vpn，免费v2ray，免费订阅，免费clash，Free VPN，Free v2ray，Free Sub，Free Clash",
       "first_seen": "2026-06-13",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-22",
+      "risk_hints": []
+    },
+    {
+      "full_name": "TelegaVPN/free-vpn-keys",
+      "html_url": "https://github.com/TelegaVPN/free-vpn-keys",
+      "url": "https://testingcf.jsdelivr.net/gh/TelegaVPN/free-vpn-keys@main/sub/base64/vless.txt",
+      "format": "base64",
+      "nodes": 54,
+      "stars": 13,
+      "repo_pushed_at": "2026-11-22",
+      "description": "Open Xray-core & sing-box telemetry dataset, split-tunneling rulesets, CLI security auditor, and auto-verified VLESS Reality / Hysteria2 / Clash Meta feeds.",
+      "first_seen": "2026-10-18",
+      "last_seen": "2026-11-22",
       "risk_hints": []
     },
     {
@@ -790,21 +831,6 @@
       "description": "Free V2Ray / Clash / Sing-box subscription nodes (auto collected public free nodes)",
       "first_seen": "2026-09-20",
       "last_seen": "2026-10-04",
-      "risk_hints": [
-        "⚠低星(信任低,可能SEO垃圾仓库)"
-      ]
-    },
-    {
-      "full_name": "grisha-seleznev/free-vless-keys-russia",
-      "html_url": "https://github.com/grisha-seleznev/free-vless-keys-russia",
-      "url": "https://testingcf.jsdelivr.net/gh/grisha-seleznev/free-vless-keys-russia@main/sub.txt",
-      "format": "plain",
-      "nodes": 46,
-      "stars": 1,
-      "repo_pushed_at": "2026-11-15",
-      "description": "🔑 Бесплатные VLESS ключи для России — автообновление каждые 2 часа. Ключи в Telegram: @vless_bounty_bot",
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-15",
       "risk_hints": [
         "⚠低星(信任低,可能SEO垃圾仓库)"
       ]
@@ -836,6 +862,19 @@
       "risk_hints": []
     },
     {
+      "full_name": "ermaozi01/free_clash_vpn",
+      "html_url": "https://github.com/ermaozi01/free_clash_vpn",
+      "url": "https://testingcf.jsdelivr.net/gh/ermaozi01/free_clash_vpn@main/subscribe/v2ray.txt",
+      "format": "base64",
+      "nodes": 30,
+      "stars": 842,
+      "repo_pushed_at": "2026-11-22",
+      "description": "✈️ 2023 免费机场 / 免费VPN -> 自动获取免 clash/v2ray/trojan/sr/ssr 订阅链接，间隔12小时持续更新 | 科学上网 | 翻墙 | 梯子 | 免费节点",
+      "first_seen": "2026-09-27",
+      "last_seen": "2026-11-22",
+      "risk_hints": []
+    },
+    {
       "full_name": "v2raynnodes/clashfree",
       "html_url": "https://github.com/v2raynnodes/clashfree",
       "url": "https://testingcf.jsdelivr.net/gh/v2raynnodes/clashfree@main/nodes/nodefree.txt",
@@ -846,34 +885,6 @@
       "description": "clash节点、免费clash节点、免费梯子、clash科学上网、clash翻墙、clash订阅链接、翻墙-科学上网、自由上网、免费科学上网、免费翻墙、fanqiang、免费节点、免费梯子、免费ss/v2ray/trojan节点",
       "first_seen": "2026-06-13",
       "last_seen": "2026-10-25",
-      "risk_hints": []
-    },
-    {
-      "full_name": "shifeiquan520/shifeiquan3",
-      "html_url": "https://github.com/shifeiquan520/shifeiquan3",
-      "url": "https://testingcf.jsdelivr.net/gh/shifeiquan520/shifeiquan3@main/output/base64.txt",
-      "format": "base64",
-      "nodes": 29,
-      "stars": 0,
-      "repo_pushed_at": "2026-11-08",
-      "description": "free clash/v2ray nodes subscription, auto tested every 3 hours",
-      "first_seen": "2026-10-25",
-      "last_seen": "2026-11-08",
-      "risk_hints": [
-        "⚠低星(信任低,可能SEO垃圾仓库)"
-      ]
-    },
-    {
-      "full_name": "ermaozi01/free_clash_vpn",
-      "html_url": "https://github.com/ermaozi01/free_clash_vpn",
-      "url": "https://testingcf.jsdelivr.net/gh/ermaozi01/free_clash_vpn@main/subscribe/v2ray.txt",
-      "format": "base64",
-      "nodes": 27,
-      "stars": 835,
-      "repo_pushed_at": "2026-11-15",
-      "description": "✈️ 2023 免费机场 / 免费VPN -> 自动获取免 clash/v2ray/trojan/sr/ssr 订阅链接，间隔12小时持续更新 | 科学上网 | 翻墙 | 梯子 | 免费节点",
-      "first_seen": "2026-09-27",
-      "last_seen": "2026-11-15",
       "risk_hints": []
     },
     {
@@ -890,17 +901,34 @@
       "risk_hints": []
     },
     {
-      "full_name": "ermaozi/get_subscribe",
-      "html_url": "https://github.com/ermaozi/get_subscribe",
-      "url": "https://testingcf.jsdelivr.net/gh/ermaozi/get_subscribe@main/subscribe/v2ray.txt",
+      "full_name": "nichecer/v2ray-node-share",
+      "html_url": "https://github.com/nichecer/v2ray-node-share",
+      "url": "https://testingcf.jsdelivr.net/gh/nichecer/v2ray-node-share@main/sub.txt",
+      "format": "base64",
+      "nodes": 26,
+      "stars": 3,
+      "repo_pushed_at": "2026-11-22",
+      "description": "V2Ray 免费节点分享与订阅整理，高质量翻墙节点，12小时更新一次",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
+    },
+    {
+      "full_name": "grisha-seleznev/free-vless-keys-russia",
+      "html_url": "https://github.com/grisha-seleznev/free-vless-keys-russia",
+      "url": "https://testingcf.jsdelivr.net/gh/grisha-seleznev/free-vless-keys-russia@main/sub.txt",
       "format": "plain",
-      "nodes": 25,
-      "stars": 9230,
-      "repo_pushed_at": "2026-08-23",
-      "description": "✈️ 白嫖免费机场  / 免费VPN -> 自动获取免 clash/v2ray/trojan/sr/ssr 订阅链接，持续更新 | 科学上网 | 翻墙",
-      "first_seen": "2026-08-23",
-      "last_seen": "2026-08-23",
-      "risk_hints": []
+      "nodes": 24,
+      "stars": 1,
+      "repo_pushed_at": "2026-11-22",
+      "description": "🔑 Бесплатные VLESS ключи для России — автообновление каждые 2 часа. Ключи в Telegram: @vless_bounty_bot",
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
     },
     {
       "full_name": "MrWQ/nodefreebot",
@@ -918,16 +946,31 @@
       ]
     },
     {
+      "full_name": "guhaoxin123/dsh-vpn",
+      "html_url": "https://github.com/guhaoxin123/dsh-vpn",
+      "url": "https://testingcf.jsdelivr.net/gh/guhaoxin123/dsh-vpn@main/v2rayng.txt",
+      "format": "base64",
+      "nodes": 23,
+      "stars": 0,
+      "repo_pushed_at": "2026-11-22",
+      "description": "auto-updated clash subscription (merged free sources)",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
+    },
+    {
       "full_name": "Andrejewild/happ-v2rayng-configs",
       "html_url": "https://github.com/Andrejewild/happ-v2rayng-configs",
       "url": "https://testingcf.jsdelivr.net/gh/Andrejewild/happ-v2rayng-configs@main/base64.txt",
       "format": "base64",
       "nodes": 20,
-      "stars": 2,
-      "repo_pushed_at": "2026-11-08",
+      "stars": 3,
+      "repo_pushed_at": "2026-11-22",
       "description": "🚀 mega vpn: auto-updated v2rayng, happ, hiddify, sing-box free subscription | мега впн в telegram: @vpnsmegabot",
       "first_seen": "2026-10-25",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠低星(信任低,可能SEO垃圾仓库)"
       ]
@@ -938,11 +981,11 @@
       "url": "https://testingcf.jsdelivr.net/gh/Andrejewild/hiddify-singbox-configs-ru@main/base64.txt",
       "format": "base64",
       "nodes": 20,
-      "stars": 2,
-      "repo_pushed_at": "2026-11-08",
+      "stars": 7,
+      "repo_pushed_at": "2026-11-22",
       "description": "💻 mega vpn: free hiddify next, sing-box & nekobox subscription for pc / android / ios | бесплатный мега впн @vpnsmegabot",
       "first_seen": "2026-10-25",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠低星(信任低,可能SEO垃圾仓库)"
       ]
@@ -993,6 +1036,22 @@
       ]
     },
     {
+      "full_name": "yijigu783/free-nodes",
+      "html_url": "https://github.com/yijigu783/free-nodes",
+      "url": "https://testingcf.jsdelivr.net/gh/yijigu783/free-nodes@main/nodes-full.yaml",
+      "format": "clash",
+      "nodes": 417,
+      "stars": 0,
+      "repo_pushed_at": "2026-11-22",
+      "description": "Public free Clash Meta node subscription, auto-updated",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)",
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
+    },
+    {
       "full_name": "diplole/proxy-pool",
       "html_url": "https://github.com/diplole/proxy-pool",
       "url": "https://testingcf.jsdelivr.net/gh/diplole/proxy-pool@main/clash.yaml",
@@ -1025,21 +1084,6 @@
       ]
     },
     {
-      "full_name": "share-daily/node",
-      "html_url": "https://github.com/share-daily/node",
-      "url": "https://testingcf.jsdelivr.net/gh/share-daily/node@main/clash.yaml",
-      "format": "clash",
-      "nodes": 239,
-      "stars": 20,
-      "repo_pushed_at": "2026-11-15",
-      "description": "免费节点每日更新｜Clash / V2Ray / VLESS / VMess / Trojan / Hysteria2 免费代理节点｜发布前自动检测可用性｜Telegram 实时同步",
-      "first_seen": "2026-08-23",
-      "last_seen": "2026-11-15",
-      "risk_hints": [
-        "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)"
-      ]
-    },
-    {
       "full_name": "SnapdragonLee/SystemProxy",
       "html_url": "https://github.com/SnapdragonLee/SystemProxy",
       "url": "https://testingcf.jsdelivr.net/gh/SnapdragonLee/SystemProxy@master/dist/clash_config_extra.yaml",
@@ -1055,19 +1099,18 @@
       ]
     },
     {
-      "full_name": "UIRAN23/free-vpn-subscriptions",
-      "html_url": "https://github.com/UIRAN23/free-vpn-subscriptions",
-      "url": "https://testingcf.jsdelivr.net/gh/UIRAN23/free-vpn-subscriptions@main/sub/mihomo-all.yaml",
+      "full_name": "share-daily/node",
+      "html_url": "https://github.com/share-daily/node",
+      "url": "https://testingcf.jsdelivr.net/gh/share-daily/node@main/clash.yaml",
       "format": "clash",
-      "nodes": 162,
-      "stars": 4,
-      "repo_pushed_at": "2026-11-15",
-      "description": "",
-      "first_seen": "2026-07-12",
-      "last_seen": "2026-11-15",
+      "nodes": 157,
+      "stars": 21,
+      "repo_pushed_at": "2026-11-22",
+      "description": "免费节点每日更新｜Clash / V2Ray / VLESS / VMess / Trojan / Hysteria2 免费代理节点｜发布前自动检测可用性｜Telegram 实时同步",
+      "first_seen": "2026-08-23",
+      "last_seen": "2026-11-22",
       "risk_hints": [
-        "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)",
-        "⚠低星(信任低,可能SEO垃圾仓库)"
+        "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)"
       ]
     },
     {
@@ -1087,18 +1130,19 @@
       ]
     },
     {
-      "full_name": "kooker/FreeSubsCheck",
-      "html_url": "https://github.com/kooker/FreeSubsCheck",
-      "url": "https://testingcf.jsdelivr.net/gh/kooker/FreeSubsCheck@main/mihomo.yaml",
+      "full_name": "UIRAN23/free-vpn-subscriptions",
+      "html_url": "https://github.com/UIRAN23/free-vpn-subscriptions",
+      "url": "https://testingcf.jsdelivr.net/gh/UIRAN23/free-vpn-subscriptions@main/sub/mihomo-all.yaml",
       "format": "clash",
-      "nodes": 134,
-      "stars": 457,
-      "repo_pushed_at": "2026-11-15",
-      "description": "免费节点、免费订阅 FreeSubs FreeNodes 利用 subs-check 自动从节点池爬取分享，支持 v2ray clash 等各种代理软件，部分需自行转换。",
-      "first_seen": "2026-06-13",
-      "last_seen": "2026-11-15",
+      "nodes": 119,
+      "stars": 4,
+      "repo_pushed_at": "2026-11-22",
+      "description": "",
+      "first_seen": "2026-07-12",
+      "last_seen": "2026-11-22",
       "risk_hints": [
-        "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)"
+        "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)",
+        "⚠低星(信任低,可能SEO垃圾仓库)"
       ]
     },
     {
@@ -1121,12 +1165,12 @@
       "html_url": "https://github.com/xifan001-lab/clash-sub",
       "url": "https://testingcf.jsdelivr.net/gh/xifan001-lab/clash-sub@main/clash.yaml",
       "format": "clash",
-      "nodes": 106,
+      "nodes": 104,
       "stars": 1,
-      "repo_pushed_at": "2026-11-15",
+      "repo_pushed_at": "2026-11-22",
       "description": "free clash subscription (verified nodes, non-vmess)",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)",
         "⚠低星(信任低,可能SEO垃圾仓库)"
@@ -1152,12 +1196,28 @@
       "html_url": "https://github.com/lutfiatuln/node-pool",
       "url": "https://testingcf.jsdelivr.net/gh/lutfiatuln/node-pool@main/output/clash.yaml",
       "format": "clash",
-      "nodes": 64,
+      "nodes": 75,
       "stars": 0,
-      "repo_pushed_at": "2026-11-15",
+      "repo_pushed_at": "2026-11-22",
       "description": "自建免费节点池：每30分钟抓取-测速-发布国家分组Clash订阅",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)",
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
+    },
+    {
+      "full_name": "kzeng/free-proxy-airport",
+      "html_url": "https://github.com/kzeng/free-proxy-airport",
+      "url": "https://testingcf.jsdelivr.net/gh/kzeng/free-proxy-airport@main/docs/clash.yaml",
+      "format": "clash",
+      "nodes": 61,
+      "stars": 0,
+      "repo_pushed_at": "2026-11-22",
+      "description": "Self-healing Clash free subscription generated by GitHub Actions.",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)",
         "⚠低星(信任低,可能SEO垃圾仓库)"
@@ -1174,6 +1234,37 @@
       "description": "Self-healing Clash free subscription generated by GitHub Actions.",
       "first_seen": "2026-09-20",
       "last_seen": "2026-09-20",
+      "risk_hints": [
+        "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)",
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
+    },
+    {
+      "full_name": "kooker/FreeSubsCheck",
+      "html_url": "https://github.com/kooker/FreeSubsCheck",
+      "url": "https://testingcf.jsdelivr.net/gh/kooker/FreeSubsCheck@main/mihomo.yaml",
+      "format": "clash",
+      "nodes": 44,
+      "stars": 509,
+      "repo_pushed_at": "2026-11-22",
+      "description": "免费节点、免费订阅 FreeSubs FreeNodes 利用 subs-check 自动从节点池爬取分享，支持 v2ray clash 等各种代理软件，部分需自行转换。",
+      "first_seen": "2026-06-13",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)"
+      ]
+    },
+    {
+      "full_name": "Jessie-guan/node-pool",
+      "html_url": "https://github.com/Jessie-guan/node-pool",
+      "url": "https://testingcf.jsdelivr.net/gh/Jessie-guan/node-pool@main/dist/clash.yaml",
+      "format": "clash",
+      "nodes": 40,
+      "stars": 0,
+      "repo_pushed_at": "2026-11-22",
+      "description": "daily auto-cleaned free node pool for clash/mihomo",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)",
         "⚠低星(信任低,可能SEO垃圾仓库)"
@@ -1231,12 +1322,12 @@
       "html_url": "https://github.com/zhuhaiuk/free-nodes",
       "url": "https://testingcf.jsdelivr.net/gh/zhuhaiuk/free-nodes@main/clash_config.yaml",
       "format": "clash",
-      "nodes": 36,
-      "stars": 439,
-      "repo_pushed_at": "2026-11-15",
+      "nodes": 35,
+      "stars": 458,
+      "repo_pushed_at": "2026-11-22",
       "description": "每小时自动更新的免费节点订阅，支持 Clash、Mihomo、V2Ray、Trojan、Shadowrocket 等客户端测试使用。",
       "first_seen": "2026-07-12",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)"
       ]
@@ -1335,77 +1426,93 @@
   ],
   "new_candidates": [
     {
-      "full_name": "q31r/Qode-free-v2ray-proxy",
-      "html_url": "https://github.com/q31r/Qode-free-v2ray-proxy",
-      "url": "https://testingcf.jsdelivr.net/gh/q31r/Qode-free-v2ray-proxy@main/nodes_full.txt",
-      "format": "plain",
-      "nodes": 11798,
-      "stars": 1,
-      "repo_pushed_at": "2026-11-15",
-      "description": "Automated V2Ray & proxy config collector. Publishes free VLESS, VMess, Trojan, Shadowsocks & Hysteria2 subscriptions daily. Fast, tested, ready to use.",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
-      "risk_hints": [
-        "⚠低星(信任低,可能SEO垃圾仓库)",
-        "⚠超大池(探测负载高,留意)"
-      ]
-    },
-    {
-      "full_name": "guhaoxin123/dsh-vpn",
-      "html_url": "https://github.com/guhaoxin123/dsh-vpn",
-      "url": "https://testingcf.jsdelivr.net/gh/guhaoxin123/dsh-vpn@main/v2rayng.txt",
+      "full_name": "haiwanai/free-nodes",
+      "html_url": "https://github.com/haiwanai/free-nodes",
+      "url": "https://testingcf.jsdelivr.net/gh/haiwanai/free-nodes@main/sub.txt",
       "format": "base64",
-      "nodes": 697,
+      "nodes": 160,
       "stars": 0,
-      "repo_pushed_at": "2026-11-15",
-      "description": "auto-updated clash subscription (merged free sources)",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "repo_pushed_at": "2026-11-22",
+      "description": "每日免费节点订阅｜每天实测后只发能连通的节点，Clash / 小火箭 / v2rayN 可直接导入",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠低星(信任低,可能SEO垃圾仓库)"
       ]
     },
     {
-      "full_name": "wrny7/free-node-sub",
-      "html_url": "https://github.com/wrny7/free-node-sub",
-      "url": "https://testingcf.jsdelivr.net/gh/wrny7/free-node-sub@main/docs/sub-big.txt",
-      "format": "base64",
-      "nodes": 300,
-      "stars": 1,
-      "repo_pushed_at": "2026-11-15",
-      "description": "Free node subscription for Shadowrocket and v2rayNG, updated hourly by GitHub Actions. Base64 URI subscription, no Clash YAML.",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
-      "risk_hints": [
-        "⚠低星(信任低,可能SEO垃圾仓库)"
-      ]
-    },
-    {
-      "full_name": "V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub",
-      "html_url": "https://github.com/V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub",
-      "url": "https://testingcf.jsdelivr.net/gh/V2HUBIR/V2HUBIR-Free-V2Ray-Configs-free-Sub@main/sub.txt",
+      "full_name": "Leechuihui/FreeHarbor",
+      "html_url": "https://github.com/Leechuihui/FreeHarbor",
+      "url": "https://testingcf.jsdelivr.net/gh/Leechuihui/FreeHarbor@main/sub/vless.txt",
       "format": "plain",
-      "nodes": 200,
+      "nodes": 116,
       "stars": 1,
-      "repo_pushed_at": "2026-11-15",
-      "description": "Free V2Ray, VLESS, VMess, Trojan & Shadowsocks Configs | Auto-Updated Hourly Subscription Link by @V2HUBIR | کانفیگ رایگان و لینک ساب وی تو ری",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "repo_pushed_at": "2026-11-22",
+      "description": "FreeHarbor — Free VPN node subscriptions, auto-updated every 3h, verified with real egress checks. Bilingual guides. 永久免费节点订阅",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠低星(信任低,可能SEO垃圾仓库)"
       ]
     },
     {
-      "full_name": "lutfiatuln/node-pool",
-      "html_url": "https://github.com/lutfiatuln/node-pool",
-      "url": "https://testingcf.jsdelivr.net/gh/lutfiatuln/node-pool@main/output/clash.yaml",
+      "full_name": "nichecer/v2ray-node-share",
+      "html_url": "https://github.com/nichecer/v2ray-node-share",
+      "url": "https://testingcf.jsdelivr.net/gh/nichecer/v2ray-node-share@main/sub.txt",
+      "format": "base64",
+      "nodes": 26,
+      "stars": 3,
+      "repo_pushed_at": "2026-11-22",
+      "description": "V2Ray 免费节点分享与订阅整理，高质量翻墙节点，12小时更新一次",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
+    },
+    {
+      "full_name": "yijigu783/free-nodes",
+      "html_url": "https://github.com/yijigu783/free-nodes",
+      "url": "https://testingcf.jsdelivr.net/gh/yijigu783/free-nodes@main/nodes-full.yaml",
       "format": "clash",
-      "nodes": 64,
+      "nodes": 417,
       "stars": 0,
-      "repo_pushed_at": "2026-11-15",
-      "description": "自建免费节点池：每30分钟抓取-测速-发布国家分组Clash订阅",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
+      "repo_pushed_at": "2026-11-22",
+      "description": "Public free Clash Meta node subscription, auto-updated",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)",
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
+    },
+    {
+      "full_name": "kzeng/free-proxy-airport",
+      "html_url": "https://github.com/kzeng/free-proxy-airport",
+      "url": "https://testingcf.jsdelivr.net/gh/kzeng/free-proxy-airport@main/docs/clash.yaml",
+      "format": "clash",
+      "nodes": 61,
+      "stars": 0,
+      "repo_pushed_at": "2026-11-22",
+      "description": "Self-healing Clash free subscription generated by GitHub Actions.",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
+      "risk_hints": [
+        "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)",
+        "⚠低星(信任低,可能SEO垃圾仓库)"
+      ]
+    },
+    {
+      "full_name": "Jessie-guan/node-pool",
+      "html_url": "https://github.com/Jessie-guan/node-pool",
+      "url": "https://testingcf.jsdelivr.net/gh/Jessie-guan/node-pool@main/dist/clash.yaml",
+      "format": "clash",
+      "nodes": 40,
+      "stars": 0,
+      "repo_pushed_at": "2026-11-22",
+      "description": "daily auto-cleaned free node pool for clash/mihomo",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
       "risk_hints": [
         "⚠clash(防多配置拼接解析崩,优先找该仓库的 base64/txt 版)",
         "⚠低星(信任低,可能SEO垃圾仓库)"
@@ -1418,8 +1525,8 @@
       "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
       "url": "https://testingcf.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/light/configs_base64.txt",
       "format": "base64",
-      "stars": 882,
-      "repo_pushed_at": "2026-11-15",
+      "stars": 920,
+      "repo_pushed_at": "2026-11-22",
       "age_days": 0,
       "verdict": "近期有更新"
     },
@@ -1428,9 +1535,9 @@
       "html_url": "https://github.com/Au1rxx/free-vpn-subscriptions",
       "url": "https://testingcf.jsdelivr.net/gh/Au1rxx/free-vpn-subscriptions@main/output/v2ray-base64.txt",
       "format": "base64",
-      "stars": 1128,
+      "stars": 1155,
       "repo_pushed_at": "2026-10-30",
-      "age_days": 16,
+      "age_days": 23,
       "verdict": "超过10天没更新，留意替补"
     },
     {
@@ -1439,7 +1546,7 @@
       "url": "https://testingcf.jsdelivr.net/gh/V2RayRoot/V2RayConfig@main/Config/vless.txt",
       "format": "plain",
       "stars": 177,
-      "repo_pushed_at": "2026-11-15",
+      "repo_pushed_at": "2026-11-22",
       "age_days": 0,
       "verdict": "近期有更新"
     },
@@ -1448,8 +1555,8 @@
       "html_url": "https://github.com/igareck/vpn-configs-for-russia",
       "url": "https://testingcf.jsdelivr.net/gh/igareck/vpn-configs-for-russia@main/BLACK_VLESS_RUS_mobile.txt",
       "format": "plain",
-      "stars": 9611,
-      "repo_pushed_at": "2026-11-15",
+      "stars": 9757,
+      "repo_pushed_at": "2026-11-22",
       "age_days": 0,
       "verdict": "近期有更新"
     },
@@ -1458,8 +1565,8 @@
       "html_url": "https://github.com/roosterkid/openproxylist",
       "url": "https://testingcf.jsdelivr.net/gh/roosterkid/openproxylist@main/V2RAY_BASE64.txt",
       "format": "base64",
-      "stars": 947,
-      "repo_pushed_at": "2026-11-15",
+      "stars": 954,
+      "repo_pushed_at": "2026-11-22",
       "age_days": 0,
       "verdict": "近期有更新"
     },
@@ -1468,8 +1575,8 @@
       "html_url": "https://github.com/shaoyouvip/free",
       "url": "https://testingcf.jsdelivr.net/gh/shaoyouvip/free@main/mihomo.yaml",
       "format": "clash",
-      "stars": 1350,
-      "repo_pushed_at": "2026-11-15",
+      "stars": 1374,
+      "repo_pushed_at": "2026-11-22",
       "age_days": 0,
       "verdict": "近期有更新"
     },
@@ -1478,8 +1585,8 @@
       "html_url": "https://github.com/ssrsub/ssr",
       "url": "https://testingcf.jsdelivr.net/gh/ssrsub/ssr@master/clash.yaml",
       "format": "clash",
-      "stars": 662,
-      "repo_pushed_at": "2026-11-15",
+      "stars": 664,
+      "repo_pushed_at": "2026-11-22",
       "age_days": 0,
       "verdict": "近期有更新"
     }
